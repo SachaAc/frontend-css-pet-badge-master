@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Oleo+Script+Swash+Caps:wght@400;700&display=swap');
+
+.oleo-script-swash-caps-regular {
+    font-family: "Oleo Script Swash Caps", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    background-color: white;
+    color: #B36A5E;
+}
+
+article {
+    display: inline-block;
+    background-color: #EED7C5;
+    box-shadow: 5px 5px 2px saddlebrown;
+}
+
+img {
+    width: 300px;
+    border-radius: 50%;
+    border: 8px solid #B36A5E;
+    margin-bottom: 10px;
+    padding: 32px ;
+}
+
+h2 {
+    font-family: "Oleo Script Swash Caps", sans-serif;
+    margin: 0;
+    font-size: 50px;
+    text-align: center;
+}
